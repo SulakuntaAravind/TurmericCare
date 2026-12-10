@@ -1,0 +1,56 @@
+{
+  "classes": [
+    "Aphids_Disease",
+    "Blotch",
+    "Healthy_Leaf",
+    "Leaf_Spot"
+  ],
+  "arch": "vit_small_patch14_dinov2.lvd142m",
+  "seg_size": 384,
+  "canvas": {
+    "size": 320,
+    "margin": 0.08,
+    "bg": 128,
+    "feather": 1.0
+  },
+  "temperature": 0.4504917828241063,
+  "tau": 0.85,
+  "pair": [
+    "Blotch",
+    "Leaf_Spot"
+  ],
+  "pair_max_conf": 0.8,
+  "min_leaf_frac": 0.005,
+  "cam_layers": {
+    "mid": "blocks.4",
+    "last": "blocks.6"
+  },
+  "work": 1024,
+  "smooth_sigma": 2.0,
+  "min_area_frac": 0.0005,
+  "colour": {
+    "de": 15.0,
+    "hue": 12.0,
+    "erode": 0.005
+  },
+  "pale": {
+    "tophat": 6.0,
+    "chroma": 30.0,
+    "lmin": 45.0
+  },
+  "global_ref_lab": [
+    41.568626403808594,
+    -22.0,
+    36.0
+  ],
+  "thresholds_note": "NB7: T, tau (val accuracy on given >= 0.98 lab and field, floor 0.6) and OOD (keeps 95% of val) from validation",
+  "ood": {
+    "file": "ood_stats_dinov2.npz",
+    "feature": "pre_logits",
+    "metric": "mahalanobis_min",
+    "threshold": 27.859704971313477
+  },
+  "arch_family": "vit",
+  "input_size": 224,
+  "classifier_file": "classifier_dinov2.pt"
+}

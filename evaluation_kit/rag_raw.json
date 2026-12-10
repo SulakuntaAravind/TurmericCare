@@ -1,0 +1,647 @@
+[
+ {
+  "status": "found",
+  "items": [
+   {
+    "statement": "Use of plant extracts such as garlic extracts is effective against foliar pathogens.",
+    "quote": "Use of plant extracts such as garlic extracts is effective against foliar pathogens.",
+    "source_id": "DPPQS_IPM_2022",
+    "source_title": "IPM Package of Practices for Turmeric (for producing quality turmeric for export)",
+    "page": 32,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "Follow crop rotation with cereal and legume crops to reduce the inoculum build up.",
+    "quote": "Follow crop rotation with cereal and legume crops to reduce the inoculum build up.",
+    "source_id": "NIPHM_AESA",
+    "source_title": "AESA based IPM Package — Turmeric",
+    "page": 27,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "Field sanitation should be practiced.",
+    "quote": "Field sanitation should be practiced.",
+    "source_id": "NIPHM_AESA",
+    "source_title": "AESA based IPM Package — Turmeric",
+    "page": 27,
+    "label_claim": "",
+    "label_note": ""
+   }
+  ],
+  "disclaimer": "Answers are quoted from the cited documents. Always follow the product label.",
+  "latency_ms": 6550,
+  "question": "How can leaf blotch of turmeric be managed?",
+  "seconds": 8.7
+ },
+ {
+  "status": "found",
+  "items": [
+   {
+    "statement": "Leaf spot can be controlled by spraying Carbendazim 500 g/ha or Mancozeb 1kg/ha or Copper oxy chloride 1.25 kg/ha, mixing sticker solution @ 5ml / 10 litre of spray solution.",
+    "quote": "Leaf spot controlled by spraying Carbendazim 500 g/ ha or Mancozeb 1kg/ha or Copper oxy chloride 1.25 kg/ha. Mix sticker solution @ 5ml / 10 litre of spray solution",
+    "source_id": "TNAU_HORTI",
+    "source_title": "TNAU Agritech Horticulture — Spice crops: Turmeric",
+    "page": 1,
+    "label_claim": "no",
+    "label_note": "Registered in CIB&RC lists, but no turmeric label claim found"
+   },
+   {
+    "statement": "Field sanitation should be practiced, and the crop should be sprayed with Mancozeb 0.25% or copper oxy chloride 0.25% immediately after the appearance of symptom and at 15 days interval.",
+    "quote": "Field sanitation Spray with Mancozeb 0.25% or copper oxy chloride 0.25% immediately after the appearance of symptom and at 15 days interval",
+    "source_id": "TNAU_LEAF_SPOT",
+    "source_title": "TNAU Agritech — Turmeric: Leaf spot",
+    "page": 1,
+    "label_claim": "no",
+    "label_note": "Registered in CIB&RC lists, but no turmeric label claim found"
+   },
+   {
+    "statement": "Pluck and remove the infested leaf and uproot the infested plants and destroy them. Use proper green mulching to reduce soil splashes. Field sanitation should be practiced.",
+    "quote": "Pluck and remove the infested leaf and uproot the infested plants and destroy them. Use proper green mulching to reduce soil splashes. Field sanitation should be practiced.",
+    "source_id": "DPPQS_IPM_2022",
+    "source_title": "IPM Package of Practices for Turmeric (for producing quality turmeric for export)",
+    "page": 31,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "Field sanitation should be practiced and crop rotation with cereal and legume crops should be followed to reduce the inoculum build up.",
+    "quote": "Field sanitation should be practiced. Follow crop rotation with cereal and legume crops to reduce the inoculum build up.",
+    "source_id": "NIPHM_AESA",
+    "source_title": "AESA based IPM Package — Turmeric",
+    "page": 27,
+    "label_claim": "",
+    "label_note": ""
+   }
+  ],
+  "disclaimer": "Answers are quoted from the cited documents. Always follow the product label.",
+  "latency_ms": 1708,
+  "question": "How can leaf spot of turmeric be managed?",
+  "seconds": 3.8
+ },
+ {
+  "status": "found",
+  "items": [
+   {
+    "statement": "Foliar spraying of Azoxystrobin 18.2% + Difenoconazole 11.4% SC at 1 ml litre of water is recommended for leaf spot.",
+    "quote": "Foliar spraying of combination fungicide, Azoxystrobin 18.2% + -1 Difenoconazole 11.4% SC (1 ml litre of water)",
+    "source_id": "IISR_PAMPHLET_2022",
+    "source_title": "Turmeric — Extension Pamphlet",
+    "page": 13,
+    "label_claim": "yes",
+    "label_note": "Listed for turmeric: Azoxystrobin 18.2% + Difenoconazole 11.4% w/w SC (CIBRC_FUNG_2024, PDF p.36)"
+   }
+  ],
+  "disclaimer": "Answers are quoted from the cited documents. Always follow the product label.",
+  "latency_ms": 16383,
+  "question": "Which fungicide is registered for turmeric leaf spot and what is the dose?",
+  "seconds": 18.4
+ },
+ {
+  "status": "found",
+  "items": [],
+  "disclaimer": "Answers are quoted from the cited documents. Always follow the product label.",
+  "latency_ms": 31991,
+  "question": "How often should mancozeb be sprayed for leaf blotch?",
+  "seconds": 34.0
+ },
+ {
+  "status": "found",
+  "items": [],
+  "disclaimer": "Answers are quoted from the cited documents. Always follow the product label.",
+  "latency_ms": 7813,
+  "question": "What is the waiting period before harvest after spraying azoxystrobin and difenoconazole?",
+  "seconds": 9.9
+ },
+ {
+  "status": "found",
+  "items": [
+   {
+    "statement": "Seed rhizomes should be treated with mancozeb 0.3% (3 g/L of water) and quinalphos @ 1.5 mL/L for 30 minutes, then shade dried for 3-4 hours.",
+    "quote": "The seed rhizomes are treated with mancozeb 0.3% (3 g/L of water) and quinalphos @ 1.5 mL/L for 30 minutes, shade dried for 3-4 hours",
+    "source_id": "IISR_PAMPHLET_2022",
+    "source_title": "Turmeric — Extension Pamphlet",
+    "page": 6,
+    "label_claim": "no",
+    "label_note": "Registered in CIB&RC lists, but no turmeric label claim found"
+   },
+   {
+    "statement": "Treating seed rhizomes with metalaxyl 8% + mancozeb 64% WP (1.25 g L-1), propiconazole 25% EC (1ml L-1) & imidacloprid 17.8 SL (1ml L-1) for 30 minutes before storage and planting is effective.",
+    "quote": "Treating seed rhizomes with metalaxyl 8% + mancozeb 64% WP (1.25 g L ), propiconazole 25% EC (1ml L ) & imidacloprid 17.8 SL (1ml L ) for 30 minutes",
+    "source_id": "IISR_GAP_2026",
+    "source_title": "Good Agricultural Practices (GAP) for Turmeric (Curcuma longa L.)",
+    "page": 28,
+    "label_claim": "no",
+    "label_note": "Registered in CIB&RC lists, but no turmeric label claim found"
+   },
+   {
+    "statement": "Seed rhizomes should be primed with Trichoprime @ 5% prior to storage to improve vigour and protect from fungal pathogens.",
+    "quote": "Priming of seed rhizomes with Trichoprime @ 5% prior to storage to improve vigour of the buds, enhance sprouting and protect seed rhizomes",
+    "source_id": "IISR_GAP_2026",
+    "source_title": "Good Agricultural Practices (GAP) for Turmeric (Curcuma longa L.)",
+    "page": 28,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "Seed rhizomes should be treated with 0.3% Copper oxychloride for 30 minutes.",
+    "quote": "Treat the seed rhizomes with 0.3% Copper oxychloride for 30 min",
+    "source_id": "TNAU_HORTI",
+    "source_title": "TNAU Agritech Horticulture — Spice crops: Turmeric",
+    "page": 1,
+    "label_claim": "no",
+    "label_note": "Registered in CIB&RC lists, but no turmeric label claim found"
+   }
+  ],
+  "disclaimer": "Answers are quoted from the cited documents. Always follow the product label.",
+  "latency_ms": 4070,
+  "question": "How should seed rhizomes be treated before planting?",
+  "seconds": 6.1
+ },
+ {
+  "status": "found",
+  "items": [
+   {
+    "statement": "Crop rotation with cereal and legume crops reduces inoculum build-up for rhizome rot.",
+    "quote": "Follow crop rotation with cereal and legume crops reduce the inoculum build up.",
+    "source_id": "NIPHM_AESA",
+    "source_title": "AESA based IPM Package — Turmeric",
+    "page": 28,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "Harvested rhizomes should be stored in pits lined with sand or saw dust under shade, covered with coconut fronds.",
+    "quote": "Store the harvested rhizomes free from pest/disease in pits dug under shade, the fl oor of which is lined with sand or saw dust. Cover the pits with coconut fronds.",
+    "source_id": "NIPHM_AESA",
+    "source_title": "AESA based IPM Package — Turmeric",
+    "page": 28,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "Soft rot or bacteria rot infected rhizomes should be destroyed.",
+    "quote": "Destroy the soft rot/ bacteria rot infected rhizomes.",
+    "source_id": "NIPHM_AESA",
+    "source_title": "AESA based IPM Package — Turmeric",
+    "page": 28,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "Deep summer ploughing in turmeric fields during April-May minimizes soil population of nematodes which aggravate rhizome rot.",
+    "quote": "Deep summer ploughing in turmeric fields during AprilMay minimizes the soil population of nematodes.",
+    "source_id": "IISR_PAMPHLET_2022",
+    "source_title": "Turmeric — Extension Pamphlet",
+    "page": 15,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "Soil solarization using transparent polythene sheets (100 gauge) during summer season for 40-50 days reduces nematode population.",
+    "quote": "Soil solarization using transparent polythene sheets (100 gauge) during summer season for 40-50 days can also reduce nematode population in soil.",
+    "source_id": "IISR_PAMPHLET_2022",
+    "source_title": "Turmeric — Extension Pamphlet",
+    "page": 15,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "Application of Glyricidia compost or neem seed cake @ 1 t/ha or FYM @ 25-30 t/ha reduces nematode population.",
+    "quote": "Application of Glyricidia compost or neem seed cake @ 1 t/ha or FYM @ 25-30 t/ha will increase organic content, enhance beneficial microorganisms and reduce nematode population.",
+    "source_id": "IISR_PAMPHLET_2022",
+    "source_title": "Turmeric — Extension Pamphlet",
+    "page": 15,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "Pochonia chlamydosporia can be applied to the beds at the time of sowing @ 6 20 g/bed (10 cfu/g) for management of nematode problem.",
+    "quote": "Pochonia chlamydosporia can be applied to the beds at the time of sowing @ 6 20 g/bed (10 cfu/g) for management of nematode problem.",
+    "source_id": "IISR_PAMPHLET_2022",
+    "source_title": "Turmeric — Extension Pamphlet",
+    "page": 15,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "Only healthy and nematode free rhizomes should be used as planting material.",
+    "quote": "Use only healthy and nematode free rhizomes as planting material.",
+    "source_id": "IISR_PAMPHLET_2022",
+    "source_title": "Turmeric — Extension Pamphlet",
+    "page": 15,
+    "label_claim": "",
+    "label_note": ""
+   }
+  ],
+  "disclaimer": "Answers are quoted from the cited documents. Always follow the product label.",
+  "latency_ms": 24641,
+  "question": "How is rhizome rot of turmeric managed?",
+  "seconds": 26.7
+ },
+ {
+  "status": "found",
+  "items": [
+   {
+    "statement": "Applying Neem seed kernal extract (5 %) is recommended for thrips management.",
+    "quote": "Apply Neem seed kernal extract (5 %)",
+    "source_id": "IISR_PAMPHLET_2022",
+    "source_title": "Turmeric — Extension Pamphlet",
+    "page": 18,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "Sprays undertaken for the management of shoot borer are sufficient to manage leaf thrips.",
+    "quote": "Sprays undertaken for the management of shoot borer is sufficient to manage this pest.",
+    "source_id": "IISR_GAP_2026",
+    "source_title": "Good Agricultural Practices (GAP) for Turmeric (Curcuma longa L.)",
+    "page": 30,
+    "label_claim": "",
+    "label_note": ""
+   }
+  ],
+  "disclaimer": "Answers are quoted from the cited documents. Always follow the product label.",
+  "latency_ms": 32019,
+  "question": "How are thrips controlled in turmeric?",
+  "seconds": 34.1
+ },
+ {
+  "status": "found",
+  "items": [
+   {
+    "statement": "Use of Lantana camara and Vitex negundo as mulch at the time of planting may reduce the infection of shoot borer.",
+    "quote": "Use of Lantana camara and Vitex negundo as mulch at the time of planting may reduce the infection of shoot borer.",
+    "source_id": "NIPHM_AESA",
+    "source_title": "AESA based IPM Package — Turmeric",
+    "page": 22,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "EPN, Rhabditis/Oscheius as biopesticides for management of the shoot borer and other insect pests of turmeric.",
+    "quote": "EPN, Rhabditis/Oscheius as biopesticides for management of the shoot borer and other insect pests of turmeric.",
+    "source_id": "NIPHM_AESA",
+    "source_title": "AESA based IPM Package — Turmeric",
+    "page": 22,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "Maintaining hedgerows around the turmeric plantation also helps to maintain a population of ladybird beetle, spiders, etc.",
+    "quote": "Maintaining hedgerows around the turmeric plantation also helps to maintain a population of ladybird beetle, spiders, etc.",
+    "source_id": "NIPHM_AESA",
+    "source_title": "AESA based IPM Package — Turmeric",
+    "page": 22,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "Dindigam, Ca-68, Mannuthy local are tolerant/resistant varieties for shoot borer.",
+    "quote": "Shoot borer Dindigam, Ca-68, Mannuthy local.",
+    "source_id": "NIPHM_AESA",
+    "source_title": "AESA based IPM Package — Turmeric",
+    "page": 22,
+    "label_claim": "",
+    "label_note": ""
+   }
+  ],
+  "disclaimer": "Answers are quoted from the cited documents. Always follow the product label.",
+  "latency_ms": 8699,
+  "question": "How can shoot borer be controlled in turmeric?",
+  "seconds": 10.8
+ },
+ {
+  "status": "found",
+  "items": [
+   {
+    "statement": "Avoid continuous cultivation; rotate with non‑host crops such as green gram, black gram, cowpea, maize or sorghum for at least 2‑3 years before replanting.",
+    "quote": "Rotate with non-host crops such as green gram, black gram, cowpea, maize or sorghum for at least 2-3 years before replanting turmeric.",
+    "source_id": "IISR_GAP_2026",
+    "source_title": "Good Agricultural Practices (GAP) for Turmeric (Curcuma longa L.)",
+    "page": 28,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "Crop rotation with cereal crops, marigold, chrysanthemum, sesbania, crotalaria, gaillardia, castor bean and desmodium is recommended to manage parasitic nematodes.",
+    "quote": "Follow crop rotation with cereal crops, marigold, Chrysanthemum, Sesbania, Crotalaria spp., gaillardia, castor bean and Desmodium spp., (parasitic nematodes)",
+    "source_id": "DPPQS_IPM_2022",
+    "source_title": "IPM Package of Practices for Turmeric (for producing quality turmeric for export)",
+    "page": 37,
+    "label_claim": "",
+    "label_note": ""
+   }
+  ],
+  "disclaimer": "Answers are quoted from the cited documents. Always follow the product label.",
+  "latency_ms": 31926,
+  "question": "Which crop rotation is recommended for turmeric?",
+  "seconds": 34.0
+ },
+ {
+  "status": "found",
+  "items": [
+   {
+    "statement": "OUAT Kalinga Turmeric 1 (Surangi) is resistant to leaf blotch.",
+    "quote": "resistant to soft rot and leaf blotch",
+    "source_id": "IISR_GAP_2026",
+    "source_title": "Good Agricultural Practices (GAP) for Turmeric (Curcuma longa L.)",
+    "page": 54,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "OUAT Kalinga Turmeric 2 (Gourabh) is resistant to leaf blotch.",
+    "quote": "resistant to rhizome rot, leaf blotch and scale insect",
+    "source_id": "IISR_GAP_2026",
+    "source_title": "Good Agricultural Practices (GAP) for Turmeric (Curcuma longa L.)",
+    "page": 54,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "Chhattisgarh Haldi 2 (Shri Haldi) is moderately resistant to leaf blotch.",
+    "quote": "moderately resistant to leaf blotch, leaf spot and shoot borer",
+    "source_id": "IISR_GAP_2026",
+    "source_title": "Good Agricultural Practices (GAP) for Turmeric (Curcuma longa L.)",
+    "page": 54,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "PDKV Waigaon (GDT-06-02) is moderately resistant to leaf blotch.",
+    "quote": "moderately resistant to leaf blotch, leaf spot and shoot borer",
+    "source_id": "IISR_GAP_2026",
+    "source_title": "Good Agricultural Practices (GAP) for Turmeric (Curcuma longa L.)",
+    "page": 54,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "IISR Surya is resistant to leaf blotch.",
+    "quote": "resistant to soft rot and leaf blotch",
+    "source_id": "IISR_GAP_2026",
+    "source_title": "Good Agricultural Practices (GAP) for Turmeric (Curcuma longa L.)",
+    "page": 53,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "Amruta (GNT-4 / NVST-87) is moderately resistant to leaf blotch.",
+    "quote": "resistant to rhizome rot and moderately resistant to leaf blotch",
+    "source_id": "IISR_GAP_2026",
+    "source_title": "Good Agricultural Practices (GAP) for Turmeric (Curcuma longa L.)",
+    "page": 53,
+    "label_claim": "",
+    "label_note": ""
+   }
+  ],
+  "disclaimer": "Answers are quoted from the cited documents. Always follow the product label.",
+  "latency_ms": 1857,
+  "question": "Which turmeric varieties are resistant to leaf blotch?",
+  "seconds": 3.9
+ },
+ {
+  "status": "found",
+  "items": [
+   {
+    "statement": "Pseudomonas fluorescens (2%) with cow dung supernatant (2%) is used for seed treatment and soil drenching at planting and again at 2 and 4 months after planting.",
+    "quote": "Seed treatment/soil application with Pseudomonas fluorescens (2%) + cow dung supernatant (2%) - at the time of planting followed by applications at 2 and 4 months after planting.",
+    "source_id": "IISR_GAP_2026",
+    "source_title": "Good Agricultural Practices (GAP) for Turmeric (Curcuma longa L.)",
+    "page": 28,
+    "label_claim": "no",
+    "label_note": "Registered in CIB&RC lists, but no turmeric label claim found"
+   }
+  ],
+  "disclaimer": "Answers are quoted from the cited documents. Always follow the product label.",
+  "latency_ms": 32122,
+  "question": "How are Trichoderma or Pseudomonas used in turmeric?",
+  "seconds": 34.2
+ },
+ {
+  "status": "found",
+  "items": [
+   {
+    "statement": "Soil solarization using transparent polythene sheets (100 gauge) during summer season for 40-50 days can also reduce nematode population in soil.",
+    "quote": "Soil solarization using transparent polythene sheets (100 gauge) during summer season for 40-50 days can also reduce nematode population in soil.",
+    "source_id": "IISR_GAP_2026",
+    "source_title": "Good Agricultural Practices (GAP) for Turmeric (Curcuma longa L.)",
+    "page": 32,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "Allelopathic effect by sunhemp and marigold also reduces the nematode population.",
+    "quote": "Allelopathic effect by sunhemp and marigold also reduces the nematode population.",
+    "source_id": "IISR_GAP_2026",
+    "source_title": "Good Agricultural Practices (GAP) for Turmeric (Curcuma longa L.)",
+    "page": 32,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "Avoid planting of turmeric after cultivation of banana or solanaceous vegetables.",
+    "quote": "Avoid planting of turmeric after cultivation of banana or solanaceous vegetables.",
+    "source_id": "IISR_GAP_2026",
+    "source_title": "Good Agricultural Practices (GAP) for Turmeric (Curcuma longa L.)",
+    "page": 32,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "Use only healthy and nematode free rhizomes as planting material.",
+    "quote": "Use only healthy and nematode free rhizomes as planting material.",
+    "source_id": "IISR_GAP_2026",
+    "source_title": "Good Agricultural Practices (GAP) for Turmeric (Curcuma longa L.)",
+    "page": 32,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "Application of Glyricidia compost or neem seed cake @ 1 t/ha or FYM @ 25-30 t/ha will increase organic content, enhance beneficial microorganisms and reduce nematode population.",
+    "quote": "Application of Glyricidia compost or neem seed cake @ 1 t/ha or FYM @ 25-30 t/ha will increase organic content, enhance beneficial microorganisms and reduce nematode population.",
+    "source_id": "IISR_PAMPHLET_2022",
+    "source_title": "Turmeric — Extension Pamphlet",
+    "page": 15,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "Pochonia chlamydosporia can be applied to the beds at the time of sowing @ 6 20 g/bed (10 cfu/g) for management of nematode problem.",
+    "quote": "Pochonia chlamydosporia can be applied to the beds at the time of sowing @ 6 20 g/bed (10 cfu/g) for management of nematode problem.",
+    "source_id": "IISR_PAMPHLET_2022",
+    "source_title": "Turmeric — Extension Pamphlet",
+    "page": 15,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "Application of Carbofuran 3G @1kg a.i/ha at 3 month and 5 month of sowing can effectively control nematodes.",
+    "quote": "Application of Carbofuran 3G @1kg a.i/ha at 3 month and 5 month of sowing can effectively control nematodes.",
+    "source_id": "IISR_PAMPHLET_2022",
+    "source_title": "Turmeric — Extension Pamphlet",
+    "page": 15,
+    "label_claim": "no",
+    "label_note": "Registered in CIB&RC lists, but no turmeric label claim found"
+   },
+   {
+    "statement": "Intercropping with repellent plants like marigold,Glyricidia, Asparagus,Dahlia etc @ 5:1 (5 rows of turmeric followed by one row of repellent plant) helps in reducing nematode problems.",
+    "quote": "Intercropping with repellent plants like marigold,Glyricidia, Asparagus,Dahlia etc @ 5:1 (5 rows of turmeric followed by one row of repellent plant) helps in reducing nematode problems.",
+    "source_id": "IISR_PAMPHLET_2022",
+    "source_title": "Turmeric — Extension Pamphlet",
+    "page": 15,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "Crop rotation with Marigold, Chrysanthemum, Sesbania, Crotalaria spp.,Gaillardia, Cluster bean and Desmodium spp can be followed.",
+    "quote": "Crop rotation with Marigold, Chrysanthemum, Sesbania, Crotalaria spp.,Gaillardia, Cluster bean and Desmodium spp can be followed.",
+    "source_id": "IISR_PAMPHLET_2022",
+    "source_title": "Turmeric — Extension Pamphlet",
+    "page": 15,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "Follow crop rotation with cereal crops, marigold, Chrysanthemum, Sesbania, Crotalaria spp., gaillardia, castor bean and Desmodium spp., (parasitic nematodes)",
+    "quote": "Follow crop rotation with cereal crops, marigold, Chrysanthemum, Sesbania, Crotalaria spp., gaillardia, castor bean and Desmodium spp., (parasitic nematodes)",
+    "source_id": "DPPQS_IPM_2022",
+    "source_title": "IPM Package of Practices for Turmeric (for producing quality turmeric for export)",
+    "page": 37,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "Intercropping of turmeric with Chrysanthemum coronarium, Tagetes erecta, or growing Tagetes erecta as border crops.",
+    "quote": "Intercropping of turmeric with Chrysanthemum coronarium, Tagetes erecta, or growing Tagetes erecta as border crops.",
+    "source_id": "DPPQS_IPM_2022",
+    "source_title": "IPM Package of Practices for Turmeric (for producing quality turmeric for export)",
+    "page": 37,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "An extract of asafoetida, turmeric and water is effective against several plant pathogens including nematodes.",
+    "quote": "An extract of asafoetida, turmeric and water is effective against several plant pathogens including nematodes.",
+    "source_id": "DPPQS_IPM_2022",
+    "source_title": "IPM Package of Practices for Turmeric (for producing quality turmeric for export)",
+    "page": 37,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "Application of neem (Azaradirachta indica) seed cake 100 Kg/acre before planting",
+    "quote": "Application of neem (Azaradirachta indica) seed cake 100 Kg/acre before planting",
+    "source_id": "DPPQS_IPM_2022",
+    "source_title": "IPM Package of Practices for Turmeric (for producing quality turmeric for export)",
+    "page": 37,
+    "label_claim": "",
+    "label_note": ""
+   }
+  ],
+  "disclaimer": "Answers are quoted from the cited documents. Always follow the product label.",
+  "latency_ms": 10438,
+  "question": "How are nematodes managed in turmeric?",
+  "seconds": 12.5
+ },
+ {
+  "status": "found",
+  "items": [
+   {
+    "statement": "Pluck and remove the infested leaf and uproot the infested plants and destroy them",
+    "quote": "Pluck and remove the infested leaf and uproot the infested plants and destroy them",
+    "source_id": "DPPQS_IPM_2022",
+    "source_title": "IPM Package of Practices for Turmeric (for producing quality turmeric for export)",
+    "page": 31,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "Use proper green mulching to reduce soil splashes",
+    "quote": "Use proper green mulching to reduce soil splashes",
+    "source_id": "DPPQS_IPM_2022",
+    "source_title": "IPM Package of Practices for Turmeric (for producing quality turmeric for export)",
+    "page": 31,
+    "label_claim": "",
+    "label_note": ""
+   }
+  ],
+  "disclaimer": "Answers are quoted from the cited documents. Always follow the product label.",
+  "latency_ms": 32734,
+  "question": "What cultural practices reduce leaf spot in turmeric?",
+  "seconds": 34.8
+ },
+ {
+  "status": "found",
+  "items": [
+   {
+    "statement": "In Tamil Nadu, the heap of seed rhizomes is plastered over with earth mixed with cow dung.",
+    "quote": "In Tamil Nadu, the heap is plastered over with earth mixed with cow dung.",
+    "source_id": "IISR_PAMPHLET_2022",
+    "source_title": "Turmeric — Extension Pamphlet",
+    "page": 19,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "If scale infestations are observed, rhizomes are dipped in quinalphos 25 EC (0.075%) (3 ml/L) solution for 20-30 minutes.",
+    "quote": "The rhizomes are to be dipped in quinalphos 25 EC (0.075%) (3 ml/L) solution for 20-30 minutes if scale infestations are observed",
+    "source_id": "IISR_PAMPHLET_2022",
+    "source_title": "Turmeric — Extension Pamphlet",
+    "page": 19,
+    "label_claim": "no",
+    "label_note": "Registered in CIB&RC lists, but no turmeric label claim found"
+   },
+   {
+    "statement": "To avoid storage losses due to fungal growth, rhizomes are dipped in mancozeb (0.3%).",
+    "quote": "and in mancozeb (0.3%) to avoid storage losses due to fungal growth.",
+    "source_id": "IISR_PAMPHLET_2022",
+    "source_title": "Turmeric — Extension Pamphlet",
+    "page": 19,
+    "label_claim": "no",
+    "label_note": "Registered in CIB&RC lists, but no turmeric label claim found"
+   },
+   {
+    "statement": "Rhizomes are dipped in a solution of metalaxyl 8% + mancozeb 64% WP (1.25 g L-1), propiconazole 25% EC (1ml L-1) and imidacloprid 17.8 SL (1ml L-1) for 20-30 minutes.",
+    "quote": "The rhizomes are to be dipped in a solution of metalaxyl 8% + mancozeb 64% WP (1.25 g L ), propiconazole 25% EC (1ml L ) and imidacloprid 17.8 SL (1ml L ) for 20-30 minutes.",
+    "source_id": "IISR_GAP_2026",
+    "source_title": "Good Agricultural Practices (GAP) for Turmeric (Curcuma longa L.)",
+    "page": 34,
+    "label_claim": "no",
+    "label_note": "Registered in CIB&RC lists, but no turmeric label claim found"
+   },
+   {
+    "statement": "After dipping, rhizomes are allowed to shade-dry for 3-4 hours to avoid storage losses due to fungal growth and scale insect infestation.",
+    "quote": "After this allow them to shade-dry for 3-4 hours to avoid storage losses due to fungal growth as well as scale insect infestation.",
+    "source_id": "IISR_GAP_2026",
+    "source_title": "Good Agricultural Practices (GAP) for Turmeric (Curcuma longa L.)",
+    "page": 34,
+    "label_claim": "",
+    "label_note": ""
+   },
+   {
+    "statement": "Seed rhizomes can be stored in open sand media with a partially closed pandal.",
+    "quote": "Seed rhizomes can be stored in open sand media with a partially closed pandal.",
+    "source_id": "TNAU_HORTI",
+    "source_title": "TNAU Agritech Horticulture — Spice crops: Turmeric",
+    "page": 1,
+    "label_claim": "",
+    "label_note": ""
+   }
+  ],
+  "disclaimer": "Answers are quoted from the cited documents. Always follow the product label.",
+  "latency_ms": 20403,
+  "question": "How should seed rhizomes be stored?",
+  "seconds": 22.4
+ },
+ {
+  "status": "found",
+  "items": [],
+  "disclaimer": "Answers are quoted from the cited documents. Always follow the product label.",
+  "latency_ms": 31906,
+  "question": "What is the spray schedule of propiconazole for foliar diseases of turmeric?",
+  "seconds": 33.9
+ }
+]

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "949386385790",
+    "project_id": "turmericcare-fcaf1",
+    "storage_bucket": "turmericcare-fcaf1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:949386385790:android:3b712aea0833d1242ebb2f",
+        "android_client_info": {
+          "package_name": "com.turmericcare.turmericcare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzUgdB2f32vA7fIZjopv-jEhXOvwws96c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,53 @@
+{
+ "classes": [
+  "Aphids_Disease",
+  "Blotch",
+  "Healthy_Leaf",
+  "Leaf_Spot"
+ ],
+ "arch": "mobilenetv3_large_100",
+ "seg_size": 384,
+ "canvas": {
+  "size": 320,
+  "margin": 0.08,
+  "bg": 128,
+  "feather": 1.0
+ },
+ "temperature": 0.5728196378154453,
+ "tau": 0.9,
+ "pair": [
+  "Blotch",
+  "Leaf_Spot"
+ ],
+ "pair_max_conf": 0.8,
+ "min_leaf_frac": 0.005,
+ "cam_layers": {
+  "mid": "blocks.4",
+  "last": "blocks.6"
+ },
+ "work": 1024,
+ "smooth_sigma": 2.0,
+ "min_area_frac": 0.0005,
+ "colour": {
+  "de": 15.0,
+  "hue": 12.0,
+  "erode": 0.02
+ },
+ "pale": {
+  "tophat": 6.0,
+  "chroma": 30.0,
+  "lmin": 45.0
+ },
+ "global_ref_lab": [
+  41.568626403808594,
+  -22.0,
+  36.0
+ ],
+ "thresholds_note": "NB6b: tau = smallest with val accuracy on accepted >= 0.98 (lab and field), floor 0.6; T and OOD from NB6",
+ "ood": {
+  "file": "ood_stats.npz",
+  "feature": "pre_logits",
+  "metric": "mahalanobis_min",
+  "threshold": 40.334686279296875
+ }
+}
